@@ -1,5 +1,7 @@
 # Grundwasser Deutschland
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=germany-groundwater)
+
 Nationwide German groundwater monitor. A **static site on GitHub Pages**, fed once a day by a
 **GitHub Actions pipeline** that pulls each state's data, normalises it, and writes a single
 `data/latest.json`. The browser only ever reads that file — no server, no CORS at request time.
